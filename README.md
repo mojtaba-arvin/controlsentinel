@@ -27,7 +27,7 @@ A flagged pattern is not automatically fraud, misconduct, or non-compliance. Con
 
 ## Current status
 
-This repository documents the product concept and its discovery context. The current portfolio disposition is **DEFER** pending accountable ownership, validated users and workflows, data rights, source-grounded acceptance evidence, and completion of the product-readiness gates.
+This repository documents the product concept and its discovery context. Product ownership, intended users, data rights, and validation evidence remain open discovery topics. No implementation, architecture, or delivery decision is established in these documents.
 
 No technical architecture, data model, source integration, control taxonomy, detection method, model provider, risk-scoring method, workflow automation, or deployment approach is decided in these documents.
 
