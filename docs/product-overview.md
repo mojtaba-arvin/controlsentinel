@@ -60,7 +60,7 @@ No anomaly-detection method, fraud model, risk score, or detection-performance c
 
 ## Auditable evidence and provenance
 
-A key product expectation is that users can trace a signal to the underlying records and control context. Relevant evidence may include source identity, record period, extraction time, control definition/version, rule or analysis version, criteria, exceptions, reviewer notes, and status history.
+A key product expectation is that users can trace a signal to the underlying records and control context. Relevant evidence may include a record reference, reporting period, extraction time, control definition/version, rule or analysis version, criteria, exceptions, reviewer notes, and status history.
 
 The exact evidence record, retention policy, and audit-log contract remain open. Monitoring results should not be presented without enough context for an authorized reviewer to understand how they were produced.
 
